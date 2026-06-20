@@ -1,0 +1,51 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="40" y1="40" x2="216" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Chat Bubble -->
+  <path
+    d="M128 32
+       C182 32 224 74 224 128
+       C224 182 182 224 128 224
+       C111 224 96 220 82 213
+       L60 224
+       L67 201
+       C47 183 32 157 32 128
+       C32 74 74 32 128 32Z"
+    stroke="url(#grad)"
+    stroke-width="14"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    fill="none"
+  />
+
+  <!-- Code Symbol -->
+  <path
+    d="M96 96L72 128L96 160"
+    stroke="url(#grad)"
+    stroke-width="14"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    fill="none"
+  />
+
+  <path
+    d="M160 96L184 128L160 160"
+    stroke="url(#grad)"
+    stroke-width="14"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    fill="none"
+  />
+
+  <path
+    d="M136 84L120 172"
+    stroke="url(#grad)"
+    stroke-width="14"
+    stroke-linecap="round"
+  />
+</svg>

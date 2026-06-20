@@ -1,0 +1,85 @@
+.code-block-container {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  margin: 0.75rem 0;
+}
+
+.code-block-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
+  background: #1e1e2e;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.code-block-header-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.code-block-dots {
+  display: flex;
+  gap: 5px;
+}
+
+.code-block-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.code-block-title {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  font-family: monospace;
+}
+
+.code-block-copy-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #94a3b8;
+  border-radius: 6px;
+  padding: 0.25rem 0.625rem;
+  font-size: 0.75rem;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 600;
+  transition: all 0.15s;
+}
+
+.code-block-copy-btn.copied {
+  color: #22c55e;
+}
+
+/* Custom class name for the react-syntax-highlighter container */
+.code-block-syntax {
+  margin: 0 !important;
+  padding: 1rem !important;
+  background: var(--code-bg) !important;
+  font-size: 0.8125rem !important;
+  line-height: 1.65 !important;
+  border-radius: 0 !important;
+}
+
+/* Custom class name for react-syntax-highlighter line numbers */
+.code-block-line-number {
+  color: #334155 !important;
+  min-width: 2.5em !important;
+  padding-right: 1em !important;
+}
+
+.code-block-dot-red {
+  background: #ff5f57;
+}
+
+.code-block-dot-yellow {
+  background: #febc2e;
+}
+
+.code-block-dot-green {
+  background: #28c840;
+}
+

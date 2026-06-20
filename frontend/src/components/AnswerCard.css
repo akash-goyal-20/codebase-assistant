@@ -1,0 +1,189 @@
+.answer-card-container {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.answer-body {
+  padding: 16px 20px;
+}
+
+.answer-code-snippet-wrap {
+  padding: 0 20px 16px;
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+}
+
+.answer-sources-footer {
+  padding: 12px 20px;
+  border-top: 1px solid var(--border);
+  background: var(--bg-secondary);
+}
+
+.answer-sources-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.answer-sources-title {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+.answer-sources-title-searched {
+  font-weight: 400;
+}
+
+.answer-confidence-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.answer-confidence-bar {
+  width: 40px;
+  height: 3px;
+  background: var(--border);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.answer-confidence-bar-fill {
+  height: 100%;
+  border-radius: 99px;
+  transition: width 0.5s ease;
+}
+
+.answer-confidence-text {
+  font-size: 11.5px;
+  font-weight: 700;
+}
+
+.answer-badges-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* ── renderAnswer styles ── */
+.answer-section-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 20px;
+  margin-bottom: 6px;
+}
+
+.answer-section-header-bar {
+  width: 3px;
+  height: 14px;
+  background: var(--primary);
+  border-radius: 99px;
+  flex-shrink: 0;
+}
+
+.answer-section-header-text {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+
+.answer-bullet-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 3px;
+  padding-left: 4px;
+}
+
+.answer-bullet-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--border-strong);
+  margin-top: 7px;
+  flex-shrink: 0;
+}
+
+.answer-bullet-text {
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  margin: 0;
+}
+
+.answer-spacer {
+  height: 6px;
+}
+
+.answer-paragraph {
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin: 0 0 4px;
+}
+
+/* ── AnswerSkeleton styles ── */
+.skeleton-container {
+  padding: 16px 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.skeleton-text-block {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.skeleton-line-1 { height: 12px; width: 72%; border-radius: 6px; }
+.skeleton-line-2 { height: 12px; width: 100%; border-radius: 6px; }
+.skeleton-line-3 { height: 12px; width: 85%; border-radius: 6px; }
+.skeleton-line-4 { height: 12px; width: 60%; border-radius: 6px; }
+
+.skeleton-code-block {
+  height: 72px;
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.skeleton-badges-row {
+  display: flex;
+  gap: 6px;
+}
+
+.skeleton-badge-1 { height: 26px; width: 120px; border-radius: 8px; }
+.skeleton-badge-2 { height: 26px; width: 100px; border-radius: 8px; }
+.skeleton-badge-3 { height: 26px; width: 114px; border-radius: 8px; }
+
+/* ── Confidence Score classes ── */
+.confidence-green {
+  color: var(--green);
+}
+.confidence-yellow {
+  color: var(--yellow);
+}
+.confidence-muted {
+  color: var(--text-muted);
+}
+.confidence-bg-green {
+  background: var(--green);
+}
+.confidence-bg-yellow {
+  background: var(--yellow);
+}
+.confidence-bg-muted {
+  background: var(--text-muted);
+}

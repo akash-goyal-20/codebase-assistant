@@ -1,0 +1,76 @@
+.source-badge-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 10px;
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.15s;
+  max-width: 260px;
+}
+
+.source-badge-btn:hover {
+  border-color: var(--primary);
+  background: var(--primary-subtle);
+}
+
+.source-badge-icon {
+  flex-shrink: 0;
+}
+
+.badge-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.badge-filename {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text);
+  font-family: monospace;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 160px;
+}
+
+.badge-dir {
+  font-size: 10.5px;
+  color: var(--text-muted);
+  font-family: monospace;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 160px;
+}
+
+.badge-fn-tag {
+  font-size: 11px;
+  color: var(--secondary);
+  font-family: monospace;
+  flex-shrink: 0;
+}
+
+.badge-pct {
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+  letter-spacing: 0.01em;
+}
+
+.score-green {
+  color: var(--green);
+}
+
+.score-yellow {
+  color: var(--yellow);
+}
+
+.score-muted {
+  color: var(--text-muted);
+}
